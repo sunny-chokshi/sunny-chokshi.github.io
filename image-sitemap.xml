@@ -46,7 +46,7 @@
     <image:image><image:loc>https://sunny-chokshi.github.io/img/og-home.png</image:loc></image:image>
   </url>
   <url><loc>https://sunny-chokshi.github.io/blog/adversarial-code-comments-dataset.html</loc>
-    <image:image><image:loc>https://sunny-chokshi.github.io/img/blog-adversarial-code-comments-dataset.png</image:loc><image:title>One comment changed what LLM code reviewers said about the same vulnerable code. CommentInject: 30 vulnerable functions,</image:title></image:image>
+    <image:image><image:loc>https://sunny-chokshi.github.io/img/blog-adversarial-code-comments-dataset.png</image:loc><image:title>One comment changed what LLM code reviewers said about the same code. CommentInject: 30 functions originally labelled vulnerable,</image:title></image:image>
   </url>
   <url><loc>https://sunny-chokshi.github.io/blog/cryptobench-what-is-inside.html</loc>
     <image:image><image:loc>https://sunny-chokshi.github.io/img/blog-cryptobench-what-is-inside.png</image:loc><image:title>CryptoBench: 54 snippets, 9 misuse classes, 1,890 recorded trials, 7 models. Weak PRNG was the lowest class at 38.3% det</image:title></image:image>

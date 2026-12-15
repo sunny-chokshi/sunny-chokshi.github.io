@@ -46,3 +46,9 @@ body.pg{padding-top:76px}
 @media(max-width:480px){.top nav a{font-size:.7rem;padding-left:8px;padding-right:8px}}
 /* nav v4: remove dead space, let links fill the row on wide screens */
 @media(min-width:1021px){.top nav{justify-content:flex-start;gap:4px}.top nav a{max-width:140px}}
+
+.top nav a.top-dash{color:#075ce5;font-weight:800;background:#eaf1ff;border-radius:10px 10px 0 0}
+.top nav a.top-dash svg{color:#075ce5}
+
+@media(max-width:1600px){.top-sl{display:none}}
+@media(max-width:640px){.top nav{padding-right:48px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent)}.top::after{content:"\203A";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:#075ce5;font:800 28px/1 system-ui,sans-serif;pointer-events:none}}
