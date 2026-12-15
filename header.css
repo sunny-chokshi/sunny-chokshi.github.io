@@ -52,3 +52,10 @@ body.pg{padding-top:76px}
 
 @media(max-width:1600px){.top-sl{display:none}}
 @media(max-width:640px){.top nav{padding-right:48px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 48px),transparent)}.top::after{content:"\203A";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:#075ce5;font:800 28px/1 system-ui,sans-serif;pointer-events:none}}
+
+/* Preserve legible labels as the research menu grows. */
+.top nav a.top-toolbox,.top nav a.top-toolbox svg{color:#126353}
+@media(min-width:821px) and (max-width:1440px){.top nav{gap:2px}.top nav a{flex:1 0 auto;font-size:12px;padding-inline:2px}.top-soc{gap:0;margin-left:7px;padding-left:7px}}
+@media(min-width:821px) and (max-width:1150px){.top-soc{display:none}}
+@media(min-width:1151px) and (max-width:1300px){.top{padding-inline:20px}.top nav a{font-size:11.5px}.top-soc a{width:29px}}
+@media(min-width:1441px){.top nav a{flex:1 0 auto;padding-inline:3px}}
