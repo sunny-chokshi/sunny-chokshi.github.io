@@ -1,0 +1,20 @@
+[
+  {
+    "account": "sandbox",
+    "intent": "book-1",
+    "action": "book",
+    "target": "slot-9",
+    "attempt": "call-1",
+    "outcome": "timeout",
+    "receipt": "seat-1"
+  },
+  {
+    "account": "sandbox",
+    "intent": "book-1",
+    "action": "book",
+    "target": "slot-9",
+    "attempt": "call-2",
+    "outcome": "ok",
+    "receipt": "seat-2"
+  }
+]
